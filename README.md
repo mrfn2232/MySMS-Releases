@@ -1,5 +1,7 @@
 # MySMS
 
+[English description and user guide](#english)
+
 با تشکر از پروژهٔ [Misga](https://github.com/mirarr-app/Misga) که الهام‌بخش ساخت MySMS بوده است.
 
 MySMS برنامهٔ پیامک اندروید ۸ به بالاست. فایل نصب از [صفحهٔ انتشار MySMS](https://github.com/mrfn2232/MySMS-Releases/releases/latest) در دسترس است.
@@ -53,3 +55,30 @@ MySMS برنامهٔ پیامک اندروید ۸ به بالاست. فایل ن
 پردازش پیام‌ها و فیلترها روی گوشی انجام می‌شود. برای بررسی نسخه، برنامه به GitHub وصل می‌شود. متن پیام‌ها یا فهرست مخاطبین در درخواست به‌روزرسانی ارسال نمی‌شود.
 
 تهیهٔ نسخهٔ MySMS توسط M.Farhang، بر پایهٔ [Misga](https://github.com/mirarr-app/Misga) با مجوز GPLv3. شناسهٔ برنامه `com.miss.ga.mysms.local` است.
+
+## English
+
+**MySMS** is an SMS manager for Android 8 and later. It combines a searchable inbox, configurable spam filtering, conversation categories, and dual-SIM support. Install it and select MySMS as the default SMS app to use the inbox and send or receive messages.
+
+### Inbox and organization
+
+- Use **Not Spam** and **Spam** to switch between regular conversations and filtered messages. The tabs show unread and total counts. The launcher badge counts regular messages only.
+- Search by conversation name, number, or message text. Tap a search result to open its conversation or see the matching message.
+- Create tabs to organize conversations. Long-press a conversation to move or pin it. Inbox settings lets you reorder up to ten pinned senders.
+- Swipe a conversation or use the selection menu to mark it read or unread. Star messages for quick access, or open Trash from inbox settings to restore or permanently delete them.
+
+### Messaging and sender settings
+
+- Compose, forward, schedule, and retry messages from the conversation. Long-press a message for its actions. Double-tap a message bubble to send an emoji reaction. MySMS displays supported incoming reactions beside the original message when it can identify a unique match.
+- Tap a recognized phone number in a message to open contact details or the dialer. The app also detects one-time codes and supported card and account numbers for copying.
+- Open the gear inside a conversation to assign a sender photo, choose a notification sound or delivery mode, or select a preferred active SIM or eSIM.
+- Open **Message filter rules** in inbox settings to manage spam rules. In Spam, use a message’s menu to see which rule matched it.
+- Open **SMS forwarding** in inbox settings to configure a destination and a sender or text condition. If both conditions are set, both must match. The rule applies to non-spam messages.
+
+### Preferences, backups, and updates
+
+- In inbox settings, choose light or dark theme, set the language, adjust SIM filters, and open **Backup and Restore** to export or restore supported settings, filters, and categories.
+- Go to **Settings → About → App updates** to check for a release. When an update is downloaded and verified, select **Update** and confirm the Android installation. The optional background check runs approximately once every 24 hours.
+- MySMS processes messages and filters on the device. Checking for updates connects to GitHub. The update request does not include your messages or contacts. Conditional forwarding sends matching SMS only to the destination you configure.
+
+MySMS is maintained by M. Farhang and is based on [Misga](https://github.com/mirarr-app/Misga), licensed under GPLv3. [Download the latest release](https://github.com/mrfn2232/MySMS-Releases/releases/latest).
